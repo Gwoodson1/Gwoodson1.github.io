@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garrett Woodson | Software Engineer</title>
+  <link rel="stylesheet" href="static/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">GW<span>.</span></a>
+      <div class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#beyond">Beyond the Screen</a>
+        <a href="static/Garretts_Resume_GMI.pdf" class="btn-primary" target="_blank">Resume</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero reveal">
+      <div class="hero-content">
+        <div class="hero-badge">Software Engineering Co-op @ McGill University</div>
+        <h1 class="hero-title">My name is Garrett Woodson</h1>
+        <p class="hero-subtitle">
+          I am a software engineering student in my final year at McGill University with interests in
+          <strong>Machine Learning, AI Safety, and Robotics</strong>. Scroll down to learn more about me, or check out my <a href="static/Garretts_Resume_GMI.pdf" target="_blank">resume</a> for an overview of my experience.
+        </p>
+        <div class="hero-links">
+          <a href="https://github.com/gwoodson1" target="_blank" class="link-item">GitHub ↗</a>
+          <a href="https://linkedin.com/in/gwoodson/" target="_blank" class="link-item">LinkedIn ↗</a>
+          <a href="mailto:garrett.woodson@mail.mcgill.ca" class="link-item">Email ↗</a>
+        </div>
+      </div>
+    </section>
+
+  <section class="section" id="experience">
+    <h2 class="section-title reveal">Professional Experience</h2>
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h3>Data Science / Machine Learning Intern</h3>
+            <span class="timeline-meta">ALS Global • May 2026 – Aug 2026</span>
+          </div>
+
+          <div class="timeline-desc">
+            <p>
+              In the summer of 2026, I had the opportunity to work at ALS Global as a Data Science / Machine Learning Intern. ALS Global provides comprehensive environmental testing, laboratory services, and scientific solutions across industries; with their North American branch focusing primarily on Geoanalysis and Geochemistry testing and experiments. This role was an excellent introduction to several extremely relevant topics in modern day machine learning in a practical context.
+            </p>
+              <details class="timeline-more">
+              <summary>Read more</summary>
+              <div class="timeline-more-content">
+            <p>
+              <strong>Mineral Inversion Optimization:</strong> In my first project, I was presented with a Python application that was used to estimate the abundance of different minerals in a rock sample given the whole rock geochemistry data (ie. using the composition of different elements in the rock to infer the mineral make-up of the sample). The existing system used Linear Regression paired with ElasticNet regularization. However, it was under constrained, meaning that there were many different potential mineral compositions that could explain the given element abundances. Thus, I was given the responsibility of developing a custom loss function that incorporated both the L1 and L2 penalties of ElasticNet regularization, as well as a third penalty that aimed to minimize the Gibbs free-energy of the mineral composition solution. This further constrained the solution space and promoted solutions that were more thermodynamically stable and thus more likely to occur.
+            </p>
+
+
+                <p>
+                  <strong>Cross-Lab Computer Vision Finetuning:</strong> In another project, I was provided with a machine learning model that was designed to detect small ‘bead’ shapes in images of test tubes. The model was intended to be used in laboratories across the country, however its training data had come entirely from one lab in Vancouver and its performance did not generalize well to other labs. And so, it was my responsibility to finetune the model on images from other labs to improve its generalizability. In the process of finetuning, I had to experiment with freezing different layers of the model, data augmentation, and other strategies to improve performance. Ultimately, I was able to reduce the number of errors in non-Vancouver labs by 74% without decreasing performance on samples from the Vancouver lab.
+                </p>
+                <p>
+                  My experience at ALS was very positive and is one of the reasons I have become very interested in learning more about the practical applications of artificial intelligence and machine learning techniques.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag">Optimization</span>
+            <span class="tag">NumPy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h3>Data Science / Engineering Intern</h3>
+            <span class="timeline-meta">Transport Canada • Jan 2026 – May 2026</span>
+          </div>
+
+          <div class="timeline-desc">
+            <p>
+              My internship at Transport Canada was an incredibly fulfilling role. I thoroughly enjoyed contributing to the public service in a role that helped contribute to the efficiency and improvement of air, rail, road, and marine travel in Canada. Over the term, I was working with the Enterprise Business Intelligence and Data Analytics (eBIDA) team to support enterprise data analytics and contribute to machine learning model development.
+            </p>
+              <details class="timeline-more">
+              <summary>Read more</summary>
+              <div class="timeline-more-content">
+            <p>
+              The role was my first practical exposure to Data Science and Machine Learning. Throughout it I gained meaningful exposure to many relevant technologies including Databricks, Datafactory and the Microsoft Azure web service as a whole and how to utilize them to create pipelines for ETL (Extract, Transform, Load) processes across large datasets.
+            </p>
+
+
+                <p>
+                  The role was also a great exposure to project management and team coordination as many of my projects spanned multiple subteams within the organization, making it my responsibility to coordinate various stakeholders and their priorities and ensure the final product of my software development was satisfactory to them all.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Azure Databricks</span>
+            <span class="tag">Azure Data Factory</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h3>Software Engineering Intern</h3>
+            <span class="timeline-meta">Introspect Technology • May 2025 – Aug 2025</span>
+          </div>
+          <div class="timeline-desc">
+            <p>
+              Introspect Technology specializes in creating measurement and optimization tools that are used to test hardware equipment in a variety of industries including semiconductors, robotics, and telecommunications. During my summer there, I had the opportunity to work on several projects independently that pushed me to become a better developer and engineer. Given the electrical engineering focus of the company, many of my responsibilities as a software engineer required me to develop an understanding of lower-level computer and electrical engineering concepts to make the best decision for the higher-level software.
+            </p>
+            <details class="timeline-more">
+              <summary>Read more</summary>
+              <div class="timeline-more-content">
+              <p>
+                <strong>Non-Linearity Transfer Function:</strong> One important project I was tasked with had to do with resolving non-linearities in the testing equipment. In this context, a non-linearity occurs when there is a misalignment between when the equipment is supposed to make a measurement and when it actually makes that measurement. For example, if the equipment is expected to make a measurement at t=1s but it is actually taken at t=1.1s. These non-linearities create unreliable test outputs and need to be minimized. To approach this problem, I measured and plotted how the non-linearities changed and varied across different times and frequencies and thus was able to observe patterns in how and when they would fluctuate. With this information, I was able to create a transfer-function that could anticipate when a non-linearity was likely to occur and adjust the measurement accordingly to minimize it. Ultimately, this transfer function minimized non-linearity errors by 37%, greatly increasing the reliability of the equipment.
+              </p>
+                <p>
+                 Overall, this internship was incredibly informative and I loved the work environment that was created by all of my co-workers!
+                </p>
+              </div>
+            </details>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Embedded Protocols</span>
+            <span class="tag">GUIs</span>
+            <span class="tag">Testing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h3>Embedded Software Developer Intern</h3>
+            <span class="timeline-meta">Rogue Research • May 2024 – Aug 2024</span>
+          </div>
+            <div class="timeline-desc">
+              <p>
+                My first professional internship was at Rogue Research, a company that focuses on developing useful and practical tools used by neuroscience, neurology and psychiatric researchers to achieve their research goals. My work was primarily focused on writing embedded software for the VetRobot, a microsurgical robot used in neurosurgery. The codebase was predominantly written in C++ and the company operated partially in French, meaning I had to practice two languages to succeed in the role! Overall, it was a great exposure to lower-level software and an excellent opportunity to work on my French in a professional setting.
+              </p>
+
+              <details class="timeline-more">
+                <summary>Read more</summary>
+                <div class="timeline-more-content">
+                  <p>
+                    <strong>Server Client Controller Refactor:</strong> My major project over the course of the summer was to refactor the VetRobot's antiquated Server-Client communication protocol. The existing code had initially used a SystemController file which over time had grown to be thousands of lines long and was increasingly <span class="term-tooltip" tabindex="0" data-tooltip="Code that has become tangled, tightly coupled, and hard to follow or modify—like a bowl of spaghetti.">spaghettified</span>, which made the system challenging to maintain and debug. To resolve this, I refactored the SystemController file into two files: a ServerNetworkController and a ClientNetworkController, which communicated with each other over the network. Along the way, I investigated the different functions of the soon-to-be deprecated SystemController, removing the features that were outdated or no longer necessary, and cleanly integrating the ones that were necessary into the new protocol. The process forced me to become much better at <span class="term-tooltip" tabindex="0" data-tooltip="The practice of diving into a large, unfamiliar, or poorly documented codebase to trace how it actually works under the hood.">spelunking</span>. The updated system was considerably more resilient to crashes and more maintainable for the dev team going forward.
+                  </p>
+                  <p>
+                    I am very proud of the work I did at Rogue Research and have always been grateful for the doors it helped open in my career.
+                  </p>
+                </div>
+              </details>
+            </div>
+          <div class="tags">
+            <span class="tag">C++</span>
+            <span class="tag">Python</span>
+            <span class="tag">Embedded Systems</span>
+            <span class="tag">Robotics</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+    <!-- Expanded Deep-Dive Projects -->
+    <section class="section" id="projects">
+      <h2 class="section-title reveal">Featured Work</h2>
+      <div class="project-list">
+
+        <!-- Project 1 (Reversed Layout) -->
+        <div class="project-row reversed reveal">
+          <div class="project-info">
+            <h3 class="project-title">Full-Stack Game Retail System</h3>
+            <p class="project-desc">
+              A full-stack online retail store built with a layered architecture and RESTful APIs, featuring inventory management and complex user role permissions. Achieved 90%+ test coverage across 700+ unit and integration tests for high system reliability.
+            </p>
+            <div class="tags">
+              <span class="tag">Java Spring Boot</span>
+              <span class="tag">Vue.js</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <a href="https://github.com/McGill-ECSE321-Fall2024/project-group-13" class="btn-secondary">View Repository ↗</a>
+          </div>
+          <div class="project-image">
+            <video autoplay loop muted playsinline controls>
+              <source src="static/game-retail-demo.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-row reveal">
+          <div class="project-image">
+            <video autoplay loop muted controls playsinline>
+              <source src="static/lockin-demo.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">LockIn AI</h3>
+            <p class="project-desc">
+              A multimodal focus-monitoring application that tracks real-time eye gaze and head pose to measure user focus and classify engagement states. Integrates YOLO object detection and ML pipelines to identify distracting objects via live webcam feeds.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">React.js</span>
+              <span class="tag">MediaPipe</span>
+              <span class="tag">YOLO</span>
+              <span class="tag">OpenCV</span>
+            </div>
+            <a href="https://github.com/Timber868/Lockin-Ai" class="btn-secondary">View Repository ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+<!-- Beyond the Screen: Starlight Chart -->
+    <section class="section" id="beyond">
+      <div class="atmosphere-layer" aria-hidden="true">
+        <div class="starlight-ambient"></div>
+      </div>
+      <svg id="bg-stars-svg" class="bg-stars-canvas" aria-hidden="true"></svg>
+      
+      <div class="beyond-inner">
+
+      <div class="beyond-header reveal">
+        <div>
+          <h2 class="section-title" style="margin-bottom: 12px;">Beyond the Screen</h2>
+          <p class="beyond-subtitle">
+            I define myself by a wide range of hobbies, interests, and pastimes that constellate my life beyond what shows up on my resume. To learn more about me, click any star!
+          </p>
+        </div>
+        <div class="beyond-count">11 stars · click to explore</div>
+      </div>
+
+      <!-- Desktop / Tablet Borderless Sky -->
+      <div class="desktop-sky sky-stage reveal">
+       
+        <svg id="constellation-svg" viewBox="0 0 1100 560" role="img" aria-label="Interactive borderless constellation of Garrett Woodson's interests">
+          <defs>
+            <filter id="halo-blur" x="-150%" y="-150%" width="400%" height="400%">
+              <feGaussianBlur stdDeviation="7" />
+            </filter>
+          </defs>
+
+          <!-- Layer 1: Parallax Background Starfield -->
+          <g id="layer-bg-stars" class="parallax-layer" fill="none"></g>
+
+          <!-- Layer 2: Ultra-faint Celestial Guide Arcs -->
+          <g id="layer-celestial-arcs" class="parallax-layer" fill="none">
+            <ellipse cx="550" cy="285" rx="465" ry="225" stroke="rgba(186, 230, 253, 0.055)" stroke-width="0.9" stroke-dasharray="3 6" />
+            <ellipse cx="550" cy="285" rx="340" ry="165" stroke="rgba(255, 255, 255, 0.045)" stroke-width="0.8" />
+            <ellipse cx="550" cy="285" rx="205" ry="102" stroke="rgba(253, 230, 138, 0.045)" stroke-width="0.8" stroke-dasharray="2 8" />
+            <path d="M 90 420 Q 550 130 1010 380" stroke="rgba(186, 230, 253, 0.045)" stroke-width="0.8" />
+            <path d="M 160 110 Q 560 440 970 155" stroke="rgba(255, 255, 255, 0.035)" stroke-width="0.75" />
+            <line x1="550" y1="52" x2="550" y2="66" stroke="rgba(255,255,255,0.10)" stroke-width="0.8" />
+            <line x1="550" y1="504" x2="550" y2="518" stroke="rgba(255,255,255,0.10)" stroke-width="0.8" />
+            <line x1="78" y1="285" x2="92" y2="285" stroke="rgba(255,255,255,0.10)" stroke-width="0.8" />
+            <line x1="1008" y1="285" x2="1022" y2="285" stroke="rgba(255,255,255,0.10)" stroke-width="0.8" />
+          </g>
+
+          <!-- Layer 3: Constellation Threads -->
+          <g id="layer-edges"></g>
+
+          <!-- Layer 4: Interactive Star Nodes -->
+          <g id="layer-nodes"></g>
+        </svg>
+      </div>
+
+      <!-- Mobile Fallback -->
+      <div class="mobile-sky">
+        <div id="mobile-node-list" class="mobile-node-list"></div>
+      </div>
+      </div>
+    </section>
+
+    <footer class="footer reveal">
+      <p>© 2026 Garrett Woodson.</p>
+    </footer>
+  </main>
+
+<!-- Dark Glass Node Detail Modal -->
+  <div id="node-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div id="modal-glow" class="modal-glow"></div>
+
+      <button id="modal-close" type="button" class="modal-close" aria-label="Close modal">
+        &times;
+      </button>
+
+      <div class="modal-region-row">
+        <span id="modal-dot" class="modal-dot"></span>
+        <span id="modal-region" class="modal-region"></span>
+      </div>
+
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-meta" class="modal-meta"></p>
+      <p id="modal-desc" class="modal-desc"></p>
+
+      <div class="modal-section">
+        <div class="modal-section-label">Photo Collage</div>
+        <div id="modal-gallery" class="modal-gallery"></div>
+      </div>
+
+      <div id="modal-connections-wrap" class="modal-connections-wrap">
+        <div class="modal-section-label">Connected in the sky</div>
+        <div id="modal-connections" class="modal-connections"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Scroll Reveal Animations
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { root: null, rootMargin: '0px', threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ==========================================
+    // Starlight Chart (Exact Option 2)
+    // ==========================================
+    const NODES = [
+      {
+        id: 'powerbank',
+        label: 'DIY Power Bank',
+        title: 'Rechargeable Laptop Power Bank',
+        meta: '',
+        region: 'build & tinker',
+        x: 115, y: 195, mag: 0.9,
+        starlightTint: '#fde68a',
+        desc: 'One personal project I am proud of was building a fully functional laptop power bank from scratch with two of my friends. The power bank can charge laptops and other Type-C devices at up to 100 W and has the capacity to fully charge a MacBook air twice! The design integrates a USB-C power delivery protocol to charge laptops and other Type-C devices. We also designed a custom 3D printed case with ventilation to prevent overheating.',
+        photos: ['static/LaptopBattery1.jpg', 'static/LaptopBattery2.jpg']
+      },
+      {
+        id: 'robotics',
+        label: 'Robotics',
+        title: 'Robotics & Hardware Systems',
+        meta: '',
+        region: 'build & tinker',
+        x: 245, y: 130, mag: 1.2,
+        starlightTint: '#bae6fd',
+        desc: 'While my degree is focused on software, I love working on projects that incorporate a variety of different engineering disciplines. This is one of the reasons I am very passionate about robotics. Whether it be hackathon-style builds at the <a href="https://cqi-qec.qc.ca/" target="_blank" rel="noopener noreferrer">Quebec Engineering Competition</a> or captaining the McGill robotics team for the <a href="https://jeuxdegenie.qc.ca/en/" target="_blank" rel="noopener noreferrer">Quebec Engineering Games</a>, I love getting involved in every layer of the development stack, from the software to the electrical and even the mechanical design of our machine.',
+        photos: ['static/Robotics1.jpg', 'static/Robotics2.jpg']
+      },
+      {
+        id: 'qec',
+        label: 'Quebec Engineering Competition',
+        title: 'Quebec Engineering Competition',
+        meta: '',
+        region: 'build & tinker',
+        x: 155, y: 345, mag: 1.0,
+        starlightTint: '#e0f2fe',
+        desc: 'Throughout my time at McGill, I’ve had the privilege of representing McGill in the <a href="https://cqi-qec.qc.ca/" target="_blank" rel="noopener noreferrer">Quebec Engineering Competition</a> — an intercollegiate engineering completion between the different engineers schools of Quebec — three times in three different competitions: Junior Design, Programming, and Parlimentary Debates. Regardless of the competition, I have loved working against a racing clock and every year has been an incredible learning experience with lots of fun. ',
+        photos: ['static/QEC1.JPEG', 'static/QEC2.jpg']
+      },
+      {
+        id: 'enggames',
+        label: 'EngGames',
+        title: 'Quebec Engineering Games',
+        meta: '',
+        region: 'build & tinker',
+        x: 330, y: 275, mag: 1.3,
+        starlightTint: '#bae6fd',
+        desc: "One of the highlights of my time at McGill has been my involvement in the <a href='https://jeuxdegenie.qc.ca/en/' target='_blank' rel='noopener noreferrer'>Quebec Engineering Games</a>. The Quebec Engineering Games are the largest engineering competition in Canada, bringing together over 500 students from 12 universities from Quebec, Ontario, and New Brunswick to participate in competitions ranging from academics, robotics, entrepreneurship, and even sports! In my final year, I have had the privilege of being the captain of the robotics team which works tirelessly throughout the semester leading up to the games to create a robotic solution for the Games' robotics competition. I could not have asked to embark on this journey with a better delegation. Every member perfectly exemplified the character, attitude, and excellence that has made me fall in love with the McGill Engineering Community.",
+        photos: ['static/CoupeDeCoeur.jpg', 'static/SoftwareWin.jpg']
+      },
+      {
+        id: 'aisafety',
+        label: 'AI Safety',
+        title: 'AI Safety & Alignment',
+        meta: '',
+        region: 'ideas & curiosity',
+        x: 475, y: 105, mag: 1.15,
+        starlightTint: '#e0f2fe',
+        desc: 'One of the issues that has become increasingly important to me over the last few years is one of AI safety and alignment. As frontier models become increasingly powerful, it as absolutely essential that we invest adequate resources into interpretability and alignment research as well as comprehensive AI policy to minimize catastrophic consequences from this revolutionary technology. I am presently working through online courses provided by the Alignment Research Engineer Accelerator (<a href="https://www.arena.education/" target="_blank" rel="noopener noreferrer">ARENA</a>) to gain more confidence in my skills to contribute directly to technical AI safety. To learn more, I would encourage visiting <a href="https://airisk.mit.edu/" target="_blank" rel="noopener noreferrer">The MIT AI Risk Initiative</a>',
+        photos: ['static/AISafety1.png', 'static/AISafety2.png']
+      },
+      {
+        id: 'french',
+        label: 'French Learning',
+        title: 'Learning French',
+        meta: '',
+        region: 'ideas & curiosity',
+        x: 525, y: 255, mag: 0.95,
+        starlightTint: '#bae6fd',
+        desc: 'During my time in Montreal, my French has improved immensely. At first, this came out of necessity (picking up some basic expressions to get through the day). But over the last year, I’ve made a dedicated effort to take my comprehension from <em>un petit peu, ici ou la</em> to feeling much more comfortable in a variety of circumstances. This transformation has involved both private tutoring and self-study. It was challenging at first, but I am very proud of the progress I’ve made and in the process I have gained a greater appreciation for language and lingusitics more generally.',
+        photos: ['static/French1.png', 'static/French2.png']
+      },
+      {
+        id: 'writing',
+        label: 'Writing & Reading',
+        title: 'Writing & Reading',
+        meta: '',
+        region: 'ideas & curiosity',
+        x: 655, y: 165, mag: 1.15,
+        starlightTint: '#f8fafc',
+        desc: 'In my free time, I love to read and write. Writing is one of my favourite ways to creatively express myself and I’ll read almost anything, from The Financial Times to science fiction epics. I love taking on large behemoths of novels as a challenge to myself but also enjoy including easier reads in my rotation that help me relax and decompress after a long day. I keep most of my writing to myself but near the end of my degree I had piece published in my school newspaper which can be viewed <a href="https://issuu.com/mcgill_tribune/docs/the_tribune_volume_46_issue_5/14" target="_blank" rel="noopener noreferrer">here</a>',
+        photos: ['static/writing.png', 'static/Reading.jpg']
+      },
+      {
+        id: 'bigbrothers',
+        label: 'Volunteering',
+        title: 'Volunteering',
+        meta: '',
+        region: 'community',
+        x: 475, y: 425, mag: 1.1,
+        starlightTint: '#fef3c7',
+        desc: 'Giving back to my community has always been something very important to me. Recently, I’ve done my best to accomplish this in a few different ways. I am presently volunteering as an in-school mentor with the <a href="https://gfgsmtl.qc.ca/en/" target="_blank" rel="noopener noreferrer">Big Brothers and Big Sisters of Montréal</a>, an organization that provides one-on-one membership with youths who need it in the community. I’ve also participated in several community initiatives organized by the McGill Engineering Games delegation, including a day where we walked door-to-door to raise awareness about <a href="https://laruelledhochelaga.org/" target="_blank" rel="noopener noreferrer">La Ruelle Hochelaga</a>, a community social paediatric centre that provides free medical, psychosocial, legal, and educational services to children and families facing difficult life circumstances.',
+        photos: ['static/Volunteer1.jpg', 'static/Volunteer2.png']
+      },
+      {
+        id: 'montreal',
+        label: 'Montreal Life',
+        title: 'Life in Montreal',
+        meta: '',
+        region: 'community',
+        x: 735, y: 345, mag: 1.2,
+        starlightTint: '#fde68a',
+        desc: "Currently, I am based in Montréal. During my time here, I have developed an incredible appreciation for the city. Even after living here for years, I am still constantly discovering new things to do, whether it be discovering new bars or restaurants with my friends or taking long walks through the bohemian neighbourhoods to take in the totality of the city's culture. ",
+        photos: ['static/Montreal1.jpg', 'static/Montreal2.jpg']
+      },
+      {
+        id: 'ironman',
+        label: 'Half Ironman',
+        title: 'Half Ironman (70.3)',
+        meta: '',
+        region: 'endurance & active',
+        x: 920, y: 215, mag: 1.3,
+        starlightTint: '#f8fafc',
+        desc: 'One accomplishment I am extremely proud of is completing the Esprit de Montreal half-ironman distance triathlon. This was an event I had been training for all summer and I was able to complete the 1.9km (1.2 mile) swim, 90 km (56 mile) bike, and 21.1 km (13.1 mile) run. I ended up finishing the course in 5 hours 48 minutes and 32 seconds. I am very proud of the accomplishment, but I could never have done it without the support of my friends and family!',
+        photos: ['static/Triathlon1.JPG', 'static/Triathlon2.jpg']
+      },
+      {
+        id: 'active',
+        label: 'Staying Active',
+        title: 'Staying Active',
+        meta: '',
+        region: 'endurance & active',
+        x: 915, y: 425, mag: 1.05,
+        starlightTint: '#bae6fd',
+        desc: "I love staying active in whatever way I can. Even though I'm no longer training for a big race, I still love going on runs, hitting the gym, or participating in recreational sports.",
+        photos: ['static/StayingActive1.jpg', 'static/StayingActive2.jpg']
+      }
+    ];
+
+    const EDGES = [
+      ['qec', 'enggames'],
+      ['qec', 'robotics'],
+      ['enggames', 'robotics'],
+      ['enggames', 'bigbrothers'],
+      ['enggames', 'french'],
+      ['robotics', 'aisafety'],
+      ['robotics', 'powerbank'],
+      ['bigbrothers', 'montreal'],
+      ['aisafety', 'writing'],
+      ['writing', 'french'],
+      ['writing', 'montreal'],
+      ['montreal', 'active'],
+      ['montreal', 'ironman'],
+      ['ironman', 'active']
+    ];
+
+    (function initStarlightChart() {
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      const nodeById = Object.fromEntries(NODES.map(n => [n.id, n]));
+      const neighborsMap = {};
+      NODES.forEach(n => { neighborsMap[n.id] = new Set(); });
+      EDGES.forEach(([a, b]) => {
+        neighborsMap[a].add(b);
+        neighborsMap[b].add(a);
+      });
+
+      const arcsLayer = document.getElementById('layer-celestial-arcs');
+      const edgesLayer = document.getElementById('layer-edges');
+      const nodesLayer = document.getElementById('layer-nodes');
+      const mobileList = document.getElementById('mobile-node-list');
+
+      
+      // 1. Background starfield (deterministic seed = 4219, spans full width & height)
+      const bgStarsSvg = document.getElementById('bg-stars-svg');
+      const bgStarData = [];
+      let seed = 4219;
+      const rand = () => {
+        seed = (seed * 16807) % 2147483647;
+        return (seed - 1) / 2147483646;
+      };
+      const starTints = ['#ffffff', '#e0f2fe', '#fef3c7', '#ede9fe'];
+
+      for (let i = 0; i < 190; i++) {
+        const xPct = rand() * 100;
+        const yPct = rand() * 100;
+        const baseOpacity = 0.14 + rand() * 0.45;
+        const dot = document.createElementNS(SVG_NS, 'circle');
+        dot.setAttribute('cx', `${xPct.toFixed(2)}%`);
+        dot.setAttribute('cy', `${yPct.toFixed(2)}%`);
+        dot.setAttribute('r', (0.45 + rand() * 1.15).toFixed(2));
+        dot.setAttribute('fill', starTints[Math.floor(rand() * starTints.length)]);
+        dot.setAttribute('opacity', '0'); // Starts invisible until scrolled into view
+
+        // Stars higher up fade in first; small random jitter keeps it organic
+        const revealStart = Math.max(0, Math.min(0.75, (yPct / 100) * 0.65 + (rand() - 0.5) * 0.2));
+
+        if (rand() > 0.7) {
+          dot.classList.add('bg-star-twinkle');
+          dot.style.setProperty('--dur', `${(4.5 + rand() * 6).toFixed(1)}s`);
+          dot.style.setProperty('--delay', `${(rand() * 5).toFixed(1)}s`);
+        }
+
+        bgStarsSvg.appendChild(dot);
+        bgStarData.push({ el: dot, baseOpacity, revealStart });
+      }
+
+      // Scroll-linked fade-in
+      const beyondSection = document.getElementById('beyond');
+      const atmosphereLayer = beyondSection.querySelector('.atmosphere-layer');
+      let ticking = false;
+
+      function updateSkyOnScroll() {
+        const rect = beyondSection.getBoundingClientRect();
+        const vh = window.innerHeight;
+        // 0 when the top of #beyond enters the bottom of the screen,
+        // 1 once you've scrolled well into the section
+        const raw = (vh - rect.top) / (vh * 0.95);
+        const progress = Math.max(0, Math.min(1, raw));
+
+        atmosphereLayer.style.opacity = Math.min(1, progress * 1.2).toFixed(3);
+
+        bgStarData.forEach(({ el, baseOpacity, revealStart }) => {
+          const local = Math.max(0, Math.min(1, (progress - revealStart) / 0.3));
+          // Smoothstep curve for a gentle fade-in
+          const eased = local * local * (3 - 2 * local);
+          el.setAttribute('opacity', (baseOpacity * eased).toFixed(3));
+        });
+
+        ticking = false;
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          requestAnimationFrame(updateSkyOnScroll);
+          ticking = true;
+        }
+      }, { passive: true });
+      updateSkyOnScroll(); // Run once on load in case the user reloads mid-page
+      // 2. Curved 4-point sparkle path
+      function sparklePath(cx, cy, outerR, innerR) {
+        return [
+          `M ${cx} ${cy - outerR}`,
+          `Q ${cx} ${cy - innerR} ${cx + innerR} ${cy - innerR}`,
+          `Q ${cx + innerR} ${cy} ${cx + outerR} ${cy}`,
+          `Q ${cx + innerR} ${cy} ${cx + innerR} ${cy + innerR}`,
+          `Q ${cx} ${cy + innerR} ${cx} ${cy + outerR}`,
+          `Q ${cx} ${cy + innerR} ${cx - innerR} ${cy + innerR}`,
+          `Q ${cx - innerR} ${cy} ${cx - outerR} ${cy}`,
+          `Q ${cx - innerR} ${cy} ${cx - innerR} ${cy - innerR}`,
+          `Q ${cx} ${cy - innerR} ${cx} ${cy - outerR} Z`
+        ].join(' ');
+      }
+
+      // 3. Constellation edges
+      const edgeRefs = EDGES.map(([fromId, toId]) => {
+        const a = nodeById[fromId];
+        const b = nodeById[toId];
+        const line = document.createElementNS(SVG_NS, 'line');
+        line.setAttribute('x1', a.x);
+        line.setAttribute('y1', a.y);
+        line.setAttribute('x2', b.x);
+        line.setAttribute('y2', b.y);
+        line.classList.add('constellation-edge');
+        line.setAttribute('stroke', 'rgba(203, 213, 225, 1)');
+        line.setAttribute('stroke-opacity', '0.13');
+        line.setAttribute('stroke-width', '0.75');
+        line.setAttribute('stroke-dasharray', '2 4');
+        edgesLayer.appendChild(line);
+        return { el: line, a: fromId, b: toId };
+      });
+
+      // 4. Star nodes + mobile pills
+      const nodeRefs = NODES.map(node => {
+        const g = document.createElementNS(SVG_NS, 'g');
+        g.classList.add('constellation-node');
+        g.setAttribute('tabindex', '0');
+        g.setAttribute('role', 'button');
+        g.setAttribute('aria-label', `${node.title} — click for details`);
+
+        const hit = document.createElementNS(SVG_NS, 'circle');
+        hit.setAttribute('cx', node.x);
+        hit.setAttribute('cy', node.y);
+        hit.setAttribute('r', '26');
+        hit.setAttribute('fill', 'transparent');
+
+        const halo = document.createElementNS(SVG_NS, 'circle');
+        halo.classList.add('star-halo');
+        halo.setAttribute('cx', node.x);
+        halo.setAttribute('cy', node.y);
+        halo.setAttribute('r', (8.5 * node.mag).toFixed(1));
+        halo.setAttribute('fill', node.starlightTint);
+        halo.setAttribute('opacity', '0.22');
+        halo.setAttribute('filter', 'url(#halo-blur)');
+
+        const outerSparkle = (node.mag >= 1.05 ? 9.5 : 6.8) * node.mag;
+        const innerSparkle = outerSparkle * 0.16;
+        const sparkle = document.createElementNS(SVG_NS, 'path');
+        sparkle.classList.add('star-core');
+        sparkle.setAttribute('d', sparklePath(node.x, node.y, outerSparkle, innerSparkle));
+        sparkle.setAttribute('fill', node.starlightTint);
+        sparkle.setAttribute('opacity', '0.92');
+
+        const pinpoint = document.createElementNS(SVG_NS, 'circle');
+        pinpoint.setAttribute('cx', node.x);
+        pinpoint.setAttribute('cy', node.y);
+        pinpoint.setAttribute('r', (1.8 * node.mag).toFixed(1));
+        pinpoint.setAttribute('fill', '#ffffff');
+
+        const label = document.createElementNS(SVG_NS, 'text');
+        label.classList.add('node-label');
+        label.setAttribute('x', node.x);
+        label.setAttribute('y', node.y + 24);
+        label.textContent = node.label;
+
+        g.append(hit, halo, sparkle, pinpoint, label);
+
+        const activateHover = () => highlightConnections(node.id);
+        const clearHover = () => resetHighlights();
+
+        g.addEventListener('mouseenter', activateHover);
+        g.addEventListener('mouseleave', clearHover);
+        g.addEventListener('focus', activateHover);
+        g.addEventListener('blur', clearHover);
+        g.addEventListener('click', () => openModal(node));
+        g.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openModal(node);
+          }
+        });
+
+        nodesLayer.appendChild(g);
+
+        // Mobile pill
+        const pill = document.createElement('button');
+        pill.type = 'button';
+        pill.className = 'mobile-node-pill';
+        pill.innerHTML = `<span class="mobile-pill-dot" style="box-shadow: 0 0 8px 2px ${node.starlightTint};"></span><span>${node.label}</span>`;
+        pill.addEventListener('click', () => openModal(node));
+        mobileList.appendChild(pill);
+
+        return { el: g, id: node.id };
+      });
+
+      // 5. Hover dimming & connection highlighting
+      function highlightConnections(activeId) {
+        const connected = neighborsMap[activeId];
+        nodeRefs.forEach(({ el, id }) => {
+          const isSelf = id === activeId;
+          const isNeighbor = connected.has(id);
+          el.classList.toggle('is-neighbor', isNeighbor);
+          el.classList.toggle('is-dimmed', !isSelf && !isNeighbor);
+        });
+        edgeRefs.forEach(({ el, a, b }) => {
+          const isConnectedEdge = (a === activeId || b === activeId);
+          el.classList.toggle('is-highlighted', isConnectedEdge);
+          el.classList.toggle('is-dimmed', !isConnectedEdge);
+        });
+      }
+
+      function resetHighlights() {
+        nodeRefs.forEach(({ el }) => el.classList.remove('is-neighbor', 'is-dimmed'));
+        edgeRefs.forEach(({ el }) => el.classList.remove('is-highlighted', 'is-dimmed'));
+      }
+
+      // 6. Mouse-move parallax
+      beyondSection.addEventListener('mousemove', e => {
+        const rect = beyondSection.getBoundingClientRect();
+        const nx = (e.clientX - rect.left) / rect.width - 0.5;
+        const ny = (e.clientY - rect.top) / rect.height - 0.5;
+        bgStarsSvg.style.transform = `translate(${(-nx * 14).toFixed(1)}px, ${(-ny * 10).toFixed(1)}px) scale(1.03)`;
+        arcsLayer.style.transform = `translate(${(-nx * 7).toFixed(1)}px, ${(-ny * 5).toFixed(1)}px)`;
+      });
+      beyondSection.addEventListener('mouseleave', () => {
+        bgStarsSvg.style.transform = 'translate(0px, 0px) scale(1.03)';
+        arcsLayer.style.transform = 'translate(0px, 0px)';
+      });
+
+      // 7. Modal logic
+      const modal = document.getElementById('node-modal');
+      const modalClose = document.getElementById('modal-close');
+      const modalGlow = document.getElementById('modal-glow');
+      const modalDot = document.getElementById('modal-dot');
+      const modalRegion = document.getElementById('modal-region');
+      const modalTitle = document.getElementById('modal-title');
+      const modalMeta = document.getElementById('modal-meta');
+      const modalDesc = document.getElementById('modal-desc');
+      const modalGallery = document.getElementById('modal-gallery');
+      const modalConnections = document.getElementById('modal-connections');
+
+      function openModal(node) {
+        const tint = node.starlightTint;
+        modalGlow.style.background = tint;
+        modalDot.style.background = '#f8fafc';
+        modalDot.style.boxShadow = `0 0 10px 2px ${tint}`;
+        modalRegion.textContent = node.region;
+        modalTitle.textContent = node.title;
+        modalMeta.textContent = node.meta;
+        modalDesc.innerHTML = node.desc;
+
+        modalGallery.innerHTML = '';
+        node.photos.forEach((item, i) => {
+          // If it's a real path (e.g. 'static/ironman.jpg'), render an <img>; otherwise show the placeholder slot
+          if (item.includes('/')) {
+            const img = document.createElement('img');
+            img.src = item;
+            img.alt = node.title;
+            img.loading = 'lazy';
+            modalGallery.appendChild(img);
+          } else {
+            const slot = document.createElement('div');
+            slot.className = 'photo-placeholder';
+            slot.innerHTML = `${item}<span>Photo slot 0${i + 1}</span>`;
+            modalGallery.appendChild(slot);
+          }
+        });
+
+        modalConnections.innerHTML = '';
+        neighborsMap[node.id].forEach(neighborId => {
+          const neighbor = nodeById[neighborId];
+          const chip = document.createElement('button');
+          chip.type = 'button';
+          chip.className = 'connection-chip';
+          chip.innerHTML = `<span class="connection-chip-dot" style="box-shadow: 0 0 6px 1px ${neighbor.starlightTint};"></span><span>${neighbor.label}</span>`;
+          chip.addEventListener('click', () => openModal(neighbor));
+          modalConnections.appendChild(chip);
+        });
+
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeModal() {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+
+      modalClose.addEventListener('click', closeModal);
+      modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+      });
+    })();
+  </script>
+</body>
+</html>
